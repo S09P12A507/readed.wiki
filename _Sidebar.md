@@ -8,4 +8,4 @@
 - [API 명세서](https://ng-lee.notion.site/API-931ae066b86943c3b1f91a3be68465e0?pvs=4)
 - [화면 명세서(목업)](https://www.figma.com/file/jX6h2xbF2psikyVSepYKg5/Mockup?type=design&node-id=1-4&mode=design)
 - [기능 명세서](https://ng-lee.notion.site/042517f30fbb42278bb55a54b82bc58f?pvs=4)
-- [ERD 다이어그램]()
+- [ERD 다이어그램](https://github.com/S09P12A507/readed/wiki/ERD-%EB%8B%A4%EC%9D%B4%EC%96%B4%EA%B7%B8%EB%9E%A8)
