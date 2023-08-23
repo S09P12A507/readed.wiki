@@ -1,7 +1,7 @@
 # 리디드 Wiki
 
-- [협업 규칙(컨벤션)](https://ng-lee.notion.site/78dd791cf9c548da89373665feaecc79?pvs=4)
 - [회의록](https://ng-lee.notion.site/ba69b1d9ae4e4262a3934b0546e05b8b?pvs=4)
+- [협업 규칙(컨벤션)](https://ng-lee.notion.site/78dd791cf9c548da89373665feaecc79?pvs=4)
 
 ## Documents
 
